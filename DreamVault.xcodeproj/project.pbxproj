@@ -6,6 +6,23 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		18DAFF012FC0987200FE6EDD /* DreamGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF002FC0987200FE6EDD /* DreamGoal.swift */; };
+		18DAFF082FC0991900FE6EDD /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF072FC0991900FE6EDD /* StorageService.swift */; };
+		18DAFF0A2FC0993900FE6EDD /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF092FC0993900FE6EDD /* DashboardViewModel.swift */; };
+		18DAFF0C2FC0996D00FE6EDD /* View+GlassEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF0B2FC0996D00FE6EDD /* View+GlassEffect.swift */; };
+		18DAFF0E2FC0998300FE6EDD /* Color+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF0D2FC0998300FE6EDD /* Color+Extensions.swift */; };
+		18DAFF112FC099B500FE6EDD /* GlassBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF102FC099B500FE6EDD /* GlassBackgroundView.swift */; };
+		18DAFF142FC099DF00FE6EDD /* TotalSavingHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF132FC099DF00FE6EDD /* TotalSavingHeaderView.swift */; };
+		18DAFF182FC09A1900FE6EDD /* ProgressRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF172FC09A1900FE6EDD /* ProgressRingView.swift */; };
+		18DAFF1A2FC09A3D00FE6EDD /* GoalCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF192FC09A3D00FE6EDD /* GoalCardView.swift */; };
+		18DAFF1D2FC09A7200FE6EDD /* AddGoalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF1C2FC09A7200FE6EDD /* AddGoalView.swift */; };
+		18DAFF1F2FC09ABE00FE6EDD /* AddSavingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF1E2FC09ABE00FE6EDD /* AddSavingSheet.swift */; };
+		18DAFF212FC09AF200FE6EDD /* GoalDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF202FC09AF200FE6EDD /* GoalDetailView.swift */; };
+		18DAFF232FC09B2A00FE6EDD /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF222FC09B2A00FE6EDD /* DashboardView.swift */; };
+		18DAFF252FC09B6400FE6EDD /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DAFF242FC09B6400FE6EDD /* HapticService.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		18DAFEE32FC097F800FE6EDD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +44,20 @@
 		18DAFED52FC097F600FE6EDD /* DreamVault.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DreamVault.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		18DAFEE22FC097F800FE6EDD /* DreamVaultTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DreamVaultTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		18DAFEEC2FC097F800FE6EDD /* DreamVaultUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DreamVaultUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		18DAFF002FC0987200FE6EDD /* DreamGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DreamGoal.swift; sourceTree = "<group>"; };
+		18DAFF072FC0991900FE6EDD /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		18DAFF092FC0993900FE6EDD /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		18DAFF0B2FC0996D00FE6EDD /* View+GlassEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+GlassEffect.swift"; sourceTree = "<group>"; };
+		18DAFF0D2FC0998300FE6EDD /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Extensions.swift"; sourceTree = "<group>"; };
+		18DAFF102FC099B500FE6EDD /* GlassBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassBackgroundView.swift; sourceTree = "<group>"; };
+		18DAFF132FC099DF00FE6EDD /* TotalSavingHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TotalSavingHeaderView.swift; sourceTree = "<group>"; };
+		18DAFF172FC09A1900FE6EDD /* ProgressRingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRingView.swift; sourceTree = "<group>"; };
+		18DAFF192FC09A3D00FE6EDD /* GoalCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalCardView.swift; sourceTree = "<group>"; };
+		18DAFF1C2FC09A7200FE6EDD /* AddGoalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGoalView.swift; sourceTree = "<group>"; };
+		18DAFF1E2FC09ABE00FE6EDD /* AddSavingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSavingSheet.swift; sourceTree = "<group>"; };
+		18DAFF202FC09AF200FE6EDD /* GoalDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalDetailView.swift; sourceTree = "<group>"; };
+		18DAFF222FC09B2A00FE6EDD /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		18DAFF242FC09B6400FE6EDD /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +106,12 @@
 		18DAFECC2FC097F600FE6EDD = {
 			isa = PBXGroup;
 			children = (
+				18DAFF062FC0990100FE6EDD /* Resources */,
+				18DAFF052FC098E700FE6EDD /* Extensions */,
+				18DAFF042FC098DF00FE6EDD /* Views */,
+				18DAFF032FC098D100FE6EDD /* ViewModels */,
+				18DAFF022FC098C300FE6EDD /* Services */,
+				18DAFEFF2FC0985500FE6EDD /* Models */,
 				18DAFED72FC097F600FE6EDD /* DreamVault */,
 				18DAFEE52FC097F800FE6EDD /* DreamVaultTests */,
 				18DAFEEF2FC097F800FE6EDD /* DreamVaultUITests */,
@@ -90,6 +127,94 @@
 				18DAFEEC2FC097F800FE6EDD /* DreamVaultUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		18DAFEFF2FC0985500FE6EDD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				18DAFF002FC0987200FE6EDD /* DreamGoal.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		18DAFF022FC098C300FE6EDD /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				18DAFF072FC0991900FE6EDD /* StorageService.swift */,
+				18DAFF242FC09B6400FE6EDD /* HapticService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		18DAFF032FC098D100FE6EDD /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				18DAFF092FC0993900FE6EDD /* DashboardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		18DAFF042FC098DF00FE6EDD /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				18DAFF1B2FC09A5F00FE6EDD /* AddGoal */,
+				18DAFF152FC099F500FE6EDD /* Goal */,
+				18DAFF122FC099CD00FE6EDD /* Dashboard */,
+				18DAFF0F2FC099A100FE6EDD /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		18DAFF052FC098E700FE6EDD /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				18DAFF0B2FC0996D00FE6EDD /* View+GlassEffect.swift */,
+				18DAFF0D2FC0998300FE6EDD /* Color+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		18DAFF062FC0990100FE6EDD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		18DAFF0F2FC099A100FE6EDD /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				18DAFF102FC099B500FE6EDD /* GlassBackgroundView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		18DAFF122FC099CD00FE6EDD /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				18DAFF132FC099DF00FE6EDD /* TotalSavingHeaderView.swift */,
+				18DAFF192FC09A3D00FE6EDD /* GoalCardView.swift */,
+				18DAFF222FC09B2A00FE6EDD /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		18DAFF152FC099F500FE6EDD /* Goal */ = {
+			isa = PBXGroup;
+			children = (
+				18DAFF172FC09A1900FE6EDD /* ProgressRingView.swift */,
+				18DAFF1E2FC09ABE00FE6EDD /* AddSavingSheet.swift */,
+				18DAFF202FC09AF200FE6EDD /* GoalDetailView.swift */,
+			);
+			path = Goal;
+			sourceTree = "<group>";
+		};
+		18DAFF1B2FC09A5F00FE6EDD /* AddGoal */ = {
+			isa = PBXGroup;
+			children = (
+				18DAFF1C2FC09A7200FE6EDD /* AddGoalView.swift */,
+			);
+			path = AddGoal;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -236,6 +361,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				18DAFF1A2FC09A3D00FE6EDD /* GoalCardView.swift in Sources */,
+				18DAFF212FC09AF200FE6EDD /* GoalDetailView.swift in Sources */,
+				18DAFF142FC099DF00FE6EDD /* TotalSavingHeaderView.swift in Sources */,
+				18DAFF1D2FC09A7200FE6EDD /* AddGoalView.swift in Sources */,
+				18DAFF112FC099B500FE6EDD /* GlassBackgroundView.swift in Sources */,
+				18DAFF0A2FC0993900FE6EDD /* DashboardViewModel.swift in Sources */,
+				18DAFF232FC09B2A00FE6EDD /* DashboardView.swift in Sources */,
+				18DAFF252FC09B6400FE6EDD /* HapticService.swift in Sources */,
+				18DAFF082FC0991900FE6EDD /* StorageService.swift in Sources */,
+				18DAFF182FC09A1900FE6EDD /* ProgressRingView.swift in Sources */,
+				18DAFF012FC0987200FE6EDD /* DreamGoal.swift in Sources */,
+				18DAFF0E2FC0998300FE6EDD /* Color+Extensions.swift in Sources */,
+				18DAFF0C2FC0996D00FE6EDD /* View+GlassEffect.swift in Sources */,
+				18DAFF1F2FC09ABE00FE6EDD /* AddSavingSheet.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
